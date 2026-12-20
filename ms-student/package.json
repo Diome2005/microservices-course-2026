@@ -1,0 +1,16 @@
+{
+  "name": "ms-student",
+  "version": "1.0.0",
+  "description": "this is a microservice about the student management",
+  "repository": {
+    "type": "git",
+    "url": "origin  https://github.com/Diome2005/microservices-course-2026.git (fetch)"
+  },
+  "license": "ISC",
+  "author": "UADB:Cheikh",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
