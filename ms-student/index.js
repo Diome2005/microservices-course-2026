@@ -2,7 +2,7 @@ const express = require('express');
 const app = express()
 const port = 8888
 
-app.get('/api/student/health', (req, res) => {
+app.get('/ms-student/api/health', (req, res) => {
  //res.send('UP')
  res.json({
     "status":"UP",
